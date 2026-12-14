@@ -487,21 +487,21 @@ input:focus-visible {
 .question-block {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 14px;
 }
 
 .question-text {
   margin: 0;
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 600;
-  line-height: 1.38;
+  line-height: 1.36;
   letter-spacing: -0.01em;
 }
 
 .options-list {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .option-btn {
@@ -576,6 +576,7 @@ input:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  scroll-margin-bottom: 92px;
 }
 
 .explanation-box.is-ok {

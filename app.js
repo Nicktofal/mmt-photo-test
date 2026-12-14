@@ -480,6 +480,12 @@
     }
 
     renderQuestion();
+
+    requestAnimationFrame(() => {
+      if (!elExplanationBox.hidden) {
+        elExplanationBox.scrollIntoView({ behavior: "smooth", block: "end" });
+      }
+    });
   }
 
   function goNextQuestion() {
