@@ -1,0 +1,17 @@
+{
+  "name": "Тест по фотографии",
+  "short_name": "Фототест",
+  "description": "Подготовка к тесту по курсу Мультимедийные технологии. Фотография: 100 вопросов и шпаргалка.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#F7F6F2",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
